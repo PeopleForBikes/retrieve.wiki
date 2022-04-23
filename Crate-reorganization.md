@@ -13,7 +13,7 @@ Therefore the idea behind this proposal is to suggest a new way to organize this
 |More logical grouping of projects|More annoying for releases|
 |Easier for developers||
 
-## Potential crates for the workspace
+#### Potential crates for the workspace
 
 - **Core**: contains the models, utility functions and all the pieces that can be shared between the BNA projects. In addition it is also used to generate Python bindings.
 - **Retrieve**: a CLI tool to easily retrieve any BNA data set.
@@ -27,6 +27,10 @@ Optionally we could all add:
 ### BNA Swiss Army knife
 
 A CLI single tool regrouping all the BNA utilities. 
+
+|✅ Pros|❌ Cons|
+|---|---|
+|A very convenient tool like `git`, `gh`, etc.|A bit more difficult to add a functionality to another type of usage (e.g. webservice)|
 
 ## Potential workspace/Swiss army knife tool names
 
