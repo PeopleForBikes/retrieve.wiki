@@ -6,12 +6,15 @@ In addition, we may need to add more crates to this repository in the future, tu
 
 Therefore the idea behind this proposal is to suggest a new way to organize this tools, would it be to create a workspace which would regroup all these utilities in one place, or a Swiss army knife king of tool.
 
+## Proposed solutions
+
 ### Workspace
 
 |✅ Pros|❌ Cons|
 |---|---|
 |More logical grouping of projects|More annoying for releases|
 |Easier for developers||
+|Potentially easier to use the logic in other services||
 
 #### Potential crates for the workspace
 
@@ -20,7 +23,7 @@ Therefore the idea behind this proposal is to suggest a new way to organize this
 - **Convert**: converts a City Rating CSV file into a Shortcode CSV file that will be useable by `svggloo` to render templates.
 - **Assets**: contains BNA assets like City Ratings CSV file, brochure template, etc.
 
-Optionally we could all add:
+Optionally we could also add:
 
 - **svggloo**: while this tool does not require to be in the same workspace and could totally keep living in its on repository, it is also a foundational component of the automated workflows we are building.
 
@@ -30,11 +33,12 @@ A CLI single tool regrouping all the BNA utilities.
 
 |✅ Pros|❌ Cons|
 |---|---|
-|A very convenient tool like `git`, `gh`, etc.|A bit more difficult to add a functionality to another type of usage (e.g. webservice)|
+|A very convenient tool like `git`, `gh`, etc.|Potentially more difficult to add a functionality to another type of usage (e.g. webservice)|
+|Easier to release||
 
 ## Potential workspace/Swiss army knife tool names
 
-Since the repository would be used as a workspace, it would make sense to rename it. And since our team is the BNA mechanics, it would also make sense to try to fund a name conveying this sentiment, while referring to something which can be found in a garage. Of course we do not need to restrict ourselves too much, and any cool idea is welcome.
+Since the repository would be used differently, it would make sense to rename it. And since our team is the BNA mechanics, it would also make sense to try to find a name conveying the multi-tool idea, while referring to something which can be found in a garage. Of course we do not need to restrict ourselves too much, and any cool idea is welcome.
 
 - Pegboard
 
