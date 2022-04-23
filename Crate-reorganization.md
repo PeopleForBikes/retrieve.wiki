@@ -1,15 +1,26 @@
 ## Objective
 
-The `retrieve` repository is now home of the `retrieve` crate itself as well as the `pfbcore` crate. Besides, examples are used to provide actual functionalities that we need instead of just being examples. For instance the `to_csv` example is use to convert the City Ratings CSV file to the Shortcode CSV file. On top of having a bad name, it is not the intented purpose of the examples.
+The `retrieve` repository is now home of the `retrieve` crate itself as well as the `pfbcore` crate. Besides, examples are being used to provide actual functionalities that we need instead of just being examples. For instance the `to_csv` example is used to convert the City Ratings CSV file to the Shortcode CSV file. On top of having a bad name, it is not the intented purpose of the examples.
 
-In addition, we may need to add more crates to this repository in the future, turning it into a collection of PFB utilities rather than a single project.
+In addition, we may need to add more crates to this repository in the future, turning it into a collection of BNA utilities rather than a single project.
 
-Therefore the idea behind this proposal is to create a workspace which would contain all these utilities in one place.
+Therefore the idea behind this proposal is to create a workspace which would regroup all these utilities in one place.
 
 |✅ Pros|❌ Cons|
 |---|---|
 |More logical grouping of projects|More annoying for releases|
-|Easier for devs||
+|Easier for developers||
+
+## Potential crates for the workspace
+
+- **Core**: contains the models, utility functions and all the pieces that can be shared between the BNA projects. In addition it is also used to generate Python bindings.
+- **Retrieve**: a CLI tool to easily retrieve any BNA data set.
+- **Convert**: converts a City Rating CSV file into a Shortcode CSV file that will be useable by `svggloo` to render templates.
+- **Assets**: contains BNA assets like City Ratings CSV file, brochure template, etc.
+
+Optionally we could all add:
+
+- **svggloo**: while this tool does not require to be in the same workspace and could totally keep living in its on repository, it is also a foundational component of the automated workflows we are building.
 
 ## Potential workspace names
 
