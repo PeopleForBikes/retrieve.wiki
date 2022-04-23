@@ -4,7 +4,7 @@ The `retrieve` repository is now home of the `retrieve` crate itself as well as 
 
 In addition, we may need to add more crates to this repository in the future, turning it into a collection of BNA utilities rather than a single project.
 
-Therefore the idea behind this proposal is to suggest a new way to organize this tools, would it be to create a workspace which would regroup all these utilities in one place, or a Swiss army knife king of tool.
+Therefore the idea behind this proposal is to suggest a new way to organize these tools, would it be to create a workspace which would regroup all these utilities in one place, or a Swiss army knife king of tool.
 
 ## Proposed solutions
 
