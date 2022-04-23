@@ -4,7 +4,9 @@ The `retrieve` repository is now home of the `retrieve` crate itself as well as 
 
 In addition, we may need to add more crates to this repository in the future, turning it into a collection of BNA utilities rather than a single project.
 
-Therefore the idea behind this proposal is to create a workspace which would regroup all these utilities in one place.
+Therefore the idea behind this proposal is to suggest a new way to organize this tools, would it be to create a workspace which would regroup all these utilities in one place, or a Swiss army knife king of tool.
+
+### Workspace
 
 |✅ Pros|❌ Cons|
 |---|---|
@@ -22,7 +24,11 @@ Optionally we could all add:
 
 - **svggloo**: while this tool does not require to be in the same workspace and could totally keep living in its on repository, it is also a foundational component of the automated workflows we are building.
 
-## Potential workspace names
+### BNA Swiss Army knife
+
+A CLI single tool regrouping all the BNA utilities. 
+
+## Potential workspace/Swiss army knife tool names
 
 Since the repository would be used as a workspace, it would make sense to rename it. And since our team is the BNA mechanics, it would also make sense to try to fund a name conveying this sentiment, while referring to something which can be found in a garage. Of course we do not need to restrict ourselves too much, and any cool idea is welcome.
 
