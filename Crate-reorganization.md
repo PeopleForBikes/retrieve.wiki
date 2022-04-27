@@ -34,7 +34,7 @@ A CLI single tool regrouping all the BNA utilities.
 |✅ Pros|❌ Cons|
 |---|---|
 |A very convenient tool like `git`, `gh`, etc.|Potentially more difficult to add a functionality to another type of usage (e.g. webservice)|
-|Easier to release||
+|Easier to release|Limits us to a CLI tool|
 
 ## Potential workspace/Swiss army knife tool names
 
